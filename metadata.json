@@ -1,0 +1,6 @@
+{
+  "name": "한국인공지능·소프트웨어산업협회 (KOSA)",
+  "description": "미래 AI 및 소프트웨어 산업을 연결하고 지능형 혁신을 이끄는 KOSA (한국인공지능·소프트웨어산업협회) AX 허브 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
